@@ -1,0 +1,8 @@
+left out,model,ahead,mae,rmse,explained
+nothing,gradient boosting,all,0.03328,0.05206,0.7086
+the last hours,gradient boosting,all,0.05026,0.0729,0.4286
+yesterday,gradient boosting,all,0.03327,0.0521,0.70815
+neighbours,gradient boosting,all,0.03328,0.0522,0.70706
+what is usual,gradient boosting,all,0.03352,0.05257,0.70289
+the clock,gradient boosting,all,0.03472,0.05355,0.69175
+the zone,gradient boosting,all,0.03366,0.05248,0.70391

@@ -1,0 +1,17 @@
+topic,what,value,sign,limit,limit set,passed
+The law and the promise,"The dearest ordinary bill of any zone on any day, as a share of today's",1.0,<=,1.001,before,True
+The law and the promise,Prices above the legal limit,0.0,<=,0.0,before,True
+The law and the promise,A stricter promise is kept as well (the bill at 90%),0.89998,<=,0.901,before,True
+The exam week,"Gain over today, yuan a day",15728.5,>=,0.0,before,True
+The exam week,The same with 1.5 times the cars,274209.3359,>=,0.0,before,True
+The exam week,The same with twice the cars,673157.5,>=,0.0,before,True
+The exam week,"What the drivers gain by the prices, yuan a day",16522.8145,>=,0.0,before,True
+The exam week,"Crowded hours, compared with today",-3.8572,<=,0.0,before,True
+The exam week,"Share of other, equally likely drivers with whom it still gains",1.0,>=,0.9,before,True
+The practice city,"Average distance from what really happened, in piles",0.00053,<=,0.05,before,True
+The practice city,"Placebo reaction, in standard errors",0.03706,<=,2.0,before,True
+The practice city,"Reaction in the week that wasn't used, distance in standard errors",0.62379,<=,2.0,before,True
+The forecast,Mean error against the best simple rule,0.64412,<=,0.9,before,True
+The forecast,How often the 80% range holds,0.80076,>=,0.75,before,True
+The alarm,False alarms in five quiet weeks,0.0,<=,1.0,before,True
+The alarm,Evenings until it hears that drivers react twice as strongly,1.0,<=,4.0,before,True

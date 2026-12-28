@@ -1,0 +1,25 @@
+kind,name,zones,estimate,error
+zones,all zones,107,-0.9325,0.15469
+zones,mostly fast piles,24,-1.06967,0.19416
+zones,some fast piles,45,-0.43476,0.15877
+zones,no fast piles,38,-1.48212,0.43349
+zones,centre,24,-0.31438,0.41725
+zones,outside the centre,83,-0.95929,0.16041
+zones,cheap from 23h,38,-0.40755,0.12784
+zones,cheap from midnight,69,-1.26216,0.22604
+hours,0h,0,-2.10571,0.34883
+hours,7h,0,0.0222,0.17513
+hours,8h,0,-1.51009,0.45523
+hours,9h,0,0.46494,0.45892
+hours,10h,0,-0.86793,0.1333
+hours,11h,0,-0.19328,0.21002
+hours,12h,0,-1.45263,0.27494
+hours,14h,0,-1.14048,0.2757
+hours,15h,0,-1.02369,0.35995
+hours,16h,0,-0.26027,0.11052
+hours,17h,0,-0.45858,0.18346
+hours,19h,0,-0.37179,0.20592
+hours,21h,0,-0.09835,0.29317
+hours,23h,0,-0.42693,0.17133
+check,the week that wasn't used,107,-1.06794,0.15236
+check,"all busy piles, not only those charging",107,-0.72858,0.14868

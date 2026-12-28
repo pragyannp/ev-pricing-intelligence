@@ -1,0 +1,288 @@
+growth,prices,day,worth
+1.0,today,0,419088.8
+1.0,today,1,421732.6
+1.0,today,2,423860.4
+1.0,today,3,426592.6
+1.0,today,4,421458.9
+1.0,today,5,407784.2
+1.0,today,6,408003.6
+1.0,one flat price,0,366729.9
+1.0,one flat price,1,372959.2
+1.0,one flat price,2,361849.4
+1.0,one flat price,3,389132.2
+1.0,one flat price,4,374663.2
+1.0,one flat price,5,359577.6
+1.0,one flat price,6,358393.3
+1.0,tariff + fixed fee,0,358157.2
+1.0,tariff + fixed fee,1,348035.4
+1.0,tariff + fixed fee,2,362963.9
+1.0,tariff + fixed fee,3,358539.1
+1.0,tariff + fixed fee,4,347730.6
+1.0,tariff + fixed fee,5,388787.2
+1.0,tariff + fixed fee,6,375490.8
+1.0,the brief's surge rule,0,351304.4
+1.0,the brief's surge rule,1,357366.8
+1.0,the brief's surge rule,2,342617.8
+1.0,the brief's surge rule,3,373767.3
+1.0,the brief's surge rule,4,345229.9
+1.0,the brief's surge rule,5,321279.3
+1.0,the brief's surge rule,6,337860.2
+1.0,best timetable (LP),0,428010.0
+1.0,best timetable (LP),1,428105.4
+1.0,best timetable (LP),2,426391.4
+1.0,best timetable (LP),3,444356.4
+1.0,best timetable (LP),4,432400.9
+1.0,best timetable (LP),5,425777.0
+1.0,best timetable (LP),6,430755.1
+1.0,agent,0,431451.6
+1.0,agent,1,432278.8
+1.0,agent,2,429924.4
+1.0,agent,3,445981.1
+1.0,agent,4,435460.3
+1.0,agent,5,430344.1
+1.0,agent,6,433180.4
+1.0,"agent, school 2",0,430691.2
+1.0,"agent, school 2",1,430462.4
+1.0,"agent, school 2",2,428015.9
+1.0,"agent, school 2",3,445409.6
+1.0,"agent, school 2",4,432593.1
+1.0,"agent, school 2",5,426764.6
+1.0,"agent, school 2",6,431870.4
+1.0,"agent, school 3",0,431180.0
+1.0,"agent, school 3",1,431318.4
+1.0,"agent, school 3",2,428423.5
+1.0,"agent, school 3",3,445811.8
+1.0,"agent, school 3",4,433678.9
+1.0,"agent, school 3",5,429746.3
+1.0,"agent, school 3",6,433329.1
+1.0,agent without graph,0,431291.4
+1.0,agent without graph,1,431384.9
+1.0,agent without graph,2,429251.8
+1.0,agent without graph,3,446112.7
+1.0,agent without graph,4,434875.7
+1.0,agent without graph,5,429508.5
+1.0,agent without graph,6,432801.4
+1.0,"agent without graph, school 2",0,430520.6
+1.0,"agent without graph, school 2",1,430903.5
+1.0,"agent without graph, school 2",2,428567.4
+1.0,"agent without graph, school 2",3,445457.1
+1.0,"agent without graph, school 2",4,432054.0
+1.0,"agent without graph, school 2",5,425239.4
+1.0,"agent without graph, school 2",6,432015.0
+1.0,"agent without graph, school 3",0,430862.0
+1.0,"agent without graph, school 3",1,431411.7
+1.0,"agent without graph, school 3",2,428337.4
+1.0,"agent without graph, school 3",3,446139.8
+1.0,"agent without graph, school 3",4,434710.0
+1.0,"agent without graph, school 3",5,429772.0
+1.0,"agent without graph, school 3",6,432627.3
+1.0,agent (PPO),0,428206.2
+1.0,agent (PPO),1,429403.0
+1.0,agent (PPO),2,426378.0
+1.0,agent (PPO),3,443980.4
+1.0,agent (PPO),4,436014.3
+1.0,agent (PPO),5,431916.6
+1.0,agent (PPO),6,430626.4
+1.0,perfect foresight,0,448582.6
+1.0,perfect foresight,1,448760.7
+1.0,perfect foresight,2,447357.7
+1.0,perfect foresight,3,467088.0
+1.0,perfect foresight,4,460948.1
+1.0,perfect foresight,5,461541.0
+1.0,perfect foresight,6,453221.7
+1.5,today,0,-99630.7
+1.5,today,1,-96318.6
+1.5,today,2,-110825.6
+1.5,today,3,-147054.0
+1.5,today,4,-251754.8
+1.5,today,5,-106551.6
+1.5,today,6,-97299.3
+1.5,one flat price,0,-111059.8
+1.5,one flat price,1,-97072.1
+1.5,one flat price,2,-132786.9
+1.5,one flat price,3,-124237.2
+1.5,one flat price,4,-278766.2
+1.5,one flat price,5,-109902.5
+1.5,one flat price,6,-85641.3
+1.5,tariff + fixed fee,0,-612228.8
+1.5,tariff + fixed fee,1,-634783.5
+1.5,tariff + fixed fee,2,-598597.2
+1.5,tariff + fixed fee,3,-782850.4
+1.5,tariff + fixed fee,4,-861740.8
+1.5,tariff + fixed fee,5,-584360.4
+1.5,tariff + fixed fee,6,-601674.2
+1.5,the brief's surge rule,0,-76104.3
+1.5,the brief's surge rule,1,-64335.7
+1.5,the brief's surge rule,2,-104858.5
+1.5,the brief's surge rule,3,-90744.0
+1.5,the brief's surge rule,4,-272171.4
+1.5,the brief's surge rule,5,-140041.2
+1.5,the brief's surge rule,6,-61503.7
+1.5,best timetable (LP),0,-186060.8
+1.5,best timetable (LP),1,-212051.8
+1.5,best timetable (LP),2,-218821.2
+1.5,best timetable (LP),3,-256672.6
+1.5,best timetable (LP),4,-432379.2
+1.5,best timetable (LP),5,-237252.0
+1.5,best timetable (LP),6,-167000.3
+1.5,"best timetable, told the growth",0,51306.9
+1.5,"best timetable, told the growth",1,30241.7
+1.5,"best timetable, told the growth",2,15906.8
+1.5,"best timetable, told the growth",3,31689.8
+1.5,"best timetable, told the growth",4,-163898.3
+1.5,"best timetable, told the growth",5,-76663.4
+1.5,"best timetable, told the growth",6,33411.1
+1.5,agent,0,228179.9
+1.5,agent,1,187280.3
+1.5,agent,2,202268.9
+1.5,agent,3,181189.6
+1.5,agent,4,1040.5
+1.5,agent,5,77771.4
+1.5,agent,6,132300.3
+1.5,"agent, school 2",0,232753.0
+1.5,"agent, school 2",1,185820.4
+1.5,"agent, school 2",2,201738.7
+1.5,"agent, school 2",3,173944.9
+1.5,"agent, school 2",4,2391.7
+1.5,"agent, school 2",5,69567.3
+1.5,"agent, school 2",6,123608.8
+1.5,"agent, school 3",0,230649.4
+1.5,"agent, school 3",1,197245.9
+1.5,"agent, school 3",2,199582.6
+1.5,"agent, school 3",3,185654.0
+1.5,"agent, school 3",4,11285.1
+1.5,"agent, school 3",5,84106.9
+1.5,"agent, school 3",6,134732.4
+1.5,agent without graph,0,226341.4
+1.5,agent without graph,1,186399.7
+1.5,agent without graph,2,201361.4
+1.5,agent without graph,3,177987.0
+1.5,agent without graph,4,3757.9
+1.5,agent without graph,5,70804.6
+1.5,agent without graph,6,138270.3
+1.5,"agent without graph, school 2",0,231265.1
+1.5,"agent without graph, school 2",1,176907.7
+1.5,"agent without graph, school 2",2,200263.6
+1.5,"agent without graph, school 2",3,172470.1
+1.5,"agent without graph, school 2",4,10143.8
+1.5,"agent without graph, school 2",5,55624.2
+1.5,"agent without graph, school 2",6,110397.7
+1.5,"agent without graph, school 3",0,236005.6
+1.5,"agent without graph, school 3",1,196397.4
+1.5,"agent without graph, school 3",2,205298.4
+1.5,"agent without graph, school 3",3,188097.2
+1.5,"agent without graph, school 3",4,13936.3
+1.5,"agent without graph, school 3",5,78850.3
+1.5,"agent without graph, school 3",6,122800.1
+1.5,agent (PPO),0,190281.0
+1.5,agent (PPO),1,144980.8
+1.5,agent (PPO),2,154461.8
+1.5,agent (PPO),3,147063.7
+1.5,agent (PPO),4,-3672.3
+1.5,agent (PPO),5,54522.6
+1.5,agent (PPO),6,73097.9
+1.5,perfect foresight,0,283117.8
+1.5,perfect foresight,1,285412.5
+1.5,perfect foresight,2,297091.3
+1.5,perfect foresight,3,308552.6
+1.5,perfect foresight,4,179262.9
+1.5,perfect foresight,5,237793.6
+1.5,perfect foresight,6,251295.2
+2.0,today,0,-2.0221556e+06
+2.0,today,1,-2.0106364e+06
+2.0,today,2,-1.9802106e+06
+2.0,today,3,-2.3120895e+06
+2.0,today,4,-2.5177885e+06
+2.0,today,5,-2.127153e+06
+2.0,today,6,-2.1826928e+06
+2.0,one flat price,0,-2.1811855e+06
+2.0,one flat price,1,-2.140344e+06
+2.0,one flat price,2,-2.0952292e+06
+2.0,one flat price,3,-2.409264e+06
+2.0,one flat price,4,-2.5985308e+06
+2.0,one flat price,5,-2.2493575e+06
+2.0,one flat price,6,-2.2502762e+06
+2.0,tariff + fixed fee,0,-2.752614e+06
+2.0,tariff + fixed fee,1,-2.8066625e+06
+2.0,tariff + fixed fee,2,-2.8354842e+06
+2.0,tariff + fixed fee,3,-3.1036638e+06
+2.0,tariff + fixed fee,4,-3.1003695e+06
+2.0,tariff + fixed fee,5,-2.7343092e+06
+2.0,tariff + fixed fee,6,-2.6407905e+06
+2.0,the brief's surge rule,0,-2.0029452e+06
+2.0,the brief's surge rule,1,-2.0040102e+06
+2.0,the brief's surge rule,2,-1.9733698e+06
+2.0,the brief's surge rule,3,-2.2569562e+06
+2.0,the brief's surge rule,4,-2.587306e+06
+2.0,the brief's surge rule,5,-2.322788e+06
+2.0,the brief's surge rule,6,-2.215534e+06
+2.0,best timetable (LP),0,-2.3677145e+06
+2.0,best timetable (LP),1,-2.3716468e+06
+2.0,best timetable (LP),2,-2.346429e+06
+2.0,best timetable (LP),3,-2.6911172e+06
+2.0,best timetable (LP),4,-2.916658e+06
+2.0,best timetable (LP),5,-2.5040735e+06
+2.0,best timetable (LP),6,-2.6203718e+06
+2.0,"best timetable, told the growth",0,-1.675829e+06
+2.0,"best timetable, told the growth",1,-1.5556625e+06
+2.0,"best timetable, told the growth",2,-1.4885405e+06
+2.0,"best timetable, told the growth",3,-1.633595e+06
+2.0,"best timetable, told the growth",4,-1.950012e+06
+2.0,"best timetable, told the growth",5,-1.7527304e+06
+2.0,"best timetable, told the growth",6,-1.5639078e+06
+2.0,agent,0,-1.2063312e+06
+2.0,agent,1,-1.2474625e+06
+2.0,agent,2,-1.2487978e+06
+2.0,agent,3,-1.4473144e+06
+2.0,agent,4,-1.8982604e+06
+2.0,agent,5,-1.7313158e+06
+2.0,agent,6,-1.6611421e+06
+2.0,"agent, school 2",0,-1.226401e+06
+2.0,"agent, school 2",1,-1.2765848e+06
+2.0,"agent, school 2",2,-1.3011548e+06
+2.0,"agent, school 2",3,-1.5115909e+06
+2.0,"agent, school 2",4,-2.0008562e+06
+2.0,"agent, school 2",5,-1.9217552e+06
+2.0,"agent, school 2",6,-1.8615126e+06
+2.0,"agent, school 3",0,-1.2147615e+06
+2.0,"agent, school 3",1,-1.2394265e+06
+2.0,"agent, school 3",2,-1.2692348e+06
+2.0,"agent, school 3",3,-1.4713415e+06
+2.0,"agent, school 3",4,-1.9334958e+06
+2.0,"agent, school 3",5,-1.8172804e+06
+2.0,"agent, school 3",6,-1.7833632e+06
+2.0,agent without graph,0,-1.2067242e+06
+2.0,agent without graph,1,-1.2509629e+06
+2.0,agent without graph,2,-1.3153394e+06
+2.0,agent without graph,3,-1.474803e+06
+2.0,agent without graph,4,-1.96333e+06
+2.0,agent without graph,5,-1.8206804e+06
+2.0,agent without graph,6,-1.7739892e+06
+2.0,"agent without graph, school 2",0,-1.251308e+06
+2.0,"agent without graph, school 2",1,-1.3302996e+06
+2.0,"agent without graph, school 2",2,-1.3722848e+06
+2.0,"agent without graph, school 2",3,-1.5668976e+06
+2.0,"agent without graph, school 2",4,-2.1388428e+06
+2.0,"agent without graph, school 2",5,-2.0099846e+06
+2.0,"agent without graph, school 2",6,-2.0140158e+06
+2.0,"agent without graph, school 3",0,-1.225197e+06
+2.0,"agent without graph, school 3",1,-1.2592881e+06
+2.0,"agent without graph, school 3",2,-1.299877e+06
+2.0,"agent without graph, school 3",3,-1.4757372e+06
+2.0,"agent without graph, school 3",4,-1.960045e+06
+2.0,"agent without graph, school 3",5,-1.9253896e+06
+2.0,"agent without graph, school 3",6,-1.8220728e+06
+2.0,agent (PPO),0,-1.3641382e+06
+2.0,agent (PPO),1,-1.4511106e+06
+2.0,agent (PPO),2,-1.5247091e+06
+2.0,agent (PPO),3,-1.6925912e+06
+2.0,agent (PPO),4,-2.0837808e+06
+2.0,agent (PPO),5,-2.2436425e+06
+2.0,agent (PPO),6,-2.1383798e+06
+2.0,perfect foresight,0,-1.3199152e+06
+2.0,perfect foresight,1,-1.2215768e+06
+2.0,perfect foresight,2,-1.186166e+06
+2.0,perfect foresight,3,-1.2570164e+06
+2.0,perfect foresight,4,-1.5303719e+06
+2.0,perfect foresight,5,-1.4591212e+06
+2.0,perfect foresight,6,-1.3071408e+06

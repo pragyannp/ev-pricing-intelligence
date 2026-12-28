@@ -1,0 +1,11 @@
+test,share,graph,gain 1.0,gain 1.5,gain 2.0,growth,gain there,gain there of an agent that knows them,zones
+next door,0.3,True,14310.78125,265916.42969,469864.375,,,,
+next door,0.3,False,13467.03125,262585.52344,404153.25,,,,
+next door,0.6,True,23529.65625,272435.88281,535484.5,,,,
+next door,0.6,False,16870.40625,244917.44531,277266.875,,,,
+new zones,0.06813,True,,,,1.0,3049.77734,3476.875,49.0
+new zones,0.06813,True,,,,1.5,15164.61328,15543.02148,49.0
+new zones,0.06813,True,,,,2.0,76375.76562,82243.0,49.0
+new zones,0.06813,False,,,,1.0,3135.19531,3476.875,49.0
+new zones,0.06813,False,,,,1.5,15783.25,15543.02148,49.0
+new zones,0.06813,False,,,,2.0,69465.04688,82243.0,49.0

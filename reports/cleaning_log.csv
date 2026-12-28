@@ -1,0 +1,8 @@
+what was wrong,rows,share,what was done,why,which result it could bend
+More busy piles than the zone has,159,7e-05,Set to the number of piles,A pile can't serve two cars,Hardly anything
+More piles charging than busy,65722,0.0308,Busy raised to the number that charge,"The two counters come from different sources, and a pile that charges is busy","Crowding, slightly upwards"
+The counter shows one number for 24 hours,7317,0.00343,"Marked as unsure, not used for learning (10 zones)","Cars come and go, so the counter is stuck",Forecasts would look too good
+"Cars, but none of them charges for 6 hours",23460,0.01099,"Marked as unsure, not used for learning (28 zones)",The second counter is silent,The response to prices
+"More than 60 kW for every car, all day",241920,0.11336,Capped at 60 kW (28 zones),"The kWh column isn't a meter. It is charging time times the rated power, up to 240 kW, and no car takes that for an hour","The energy falls by 30%, and the money with it"
+The label “time-based pricing” doesn't fit the prices,0,0.0,"Read from the prices themselves: 71 zones follow a timetable, 57 carry the label (57 both)",The label misses zones in which only some stations have a timetable,Who counts as untouched
+"A true extreme: full zones, sudden jumps",0,0.0,Kept,Crowding is what this project is about,Nothing

@@ -1,0 +1,21 @@
+model,try,settings,folds,mae,rmse,explained
+gradient boosting,5,"learning_rate 0.02, n_estimators 400",3,0.03312,0.05198,0.7471
+gradient boosting,6,min_child_samples 400,3,0.03312,0.05205,0.74668
+gradient boosting,4,"learning_rate 0.02, n_estimators 800",3,0.03308,0.05205,0.74659
+gradient boosting,9,reg_lambda 50,3,0.03312,0.05207,0.74637
+gradient boosting,0,by hand,3,0.03311,0.05207,0.7463
+gradient boosting,2,num_leaves 15,3,0.03324,0.05213,0.74578
+gradient boosting,3,num_leaves 63,3,0.03311,0.0522,0.74543
+gradient boosting,10,colsample_bytree 0.4,3,0.03339,0.05227,0.74443
+gradient boosting,1,num_leaves 7,3,0.03365,0.05247,0.74227
+gradient boosting,7,min_child_samples 1500,3,0.03331,0.05258,0.74134
+gradient boosting,8,"num_leaves 15, min_child_samples 1500, learning_rate 0.02, n_estimators 600",3,0.03337,0.05266,0.74025
+gradient boosting,11,"num_leaves 7, min_child_samples 1500",3,0.03368,0.05295,0.73719
+graph network,4,rounds 3,1,0.03485,0.05342,0.69323
+graph network,6,rate 0.001,1,0.03522,0.05392,0.6875
+graph network,2,width 64,1,0.03536,0.054,0.68655
+graph network,7,rate 0.008,1,0.03537,0.0541,0.68535
+graph network,0,by hand,1,0.03541,0.05413,0.68505
+graph network,3,rounds 1,1,0.03541,0.05413,0.68497
+graph network,5,drop 0.3,1,0.0355,0.05417,0.68456
+graph network,1,width 16,1,0.03557,0.05423,0.68385

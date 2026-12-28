@@ -1,0 +1,11 @@
+question,answer
+rows,2134080
+zones,247
+five-minute steps,8640
+steps missing from the clock,0
+the same zone twice at the same moment,0
+empty cells,0
+negative values,0
+more busy piles than there are,159
+more piles charging than busy,65722
+"busy, but nothing is charging",32866

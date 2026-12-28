@@ -1,0 +1,57 @@
+model,ahead,mae,rmse,explained
+as usual,1,0.05373,0.08188,0.4848
+as usual,2,0.05379,0.08199,0.482
+as usual,3,0.05382,0.08204,0.48023
+as usual,4,0.05383,0.08208,0.47874
+as usual,5,0.05385,0.08213,0.47757
+as usual,6,0.05385,0.08212,0.47723
+as usual,all,0.05381,0.08204,0.48011
+gradient boosting,1,0.02137,0.03802,0.88889
+gradient boosting,2,0.02947,0.04914,0.8139
+gradient boosting,3,0.0341,0.05504,0.76602
+gradient boosting,4,0.03731,0.05897,0.73097
+gradient boosting,5,0.03978,0.06202,0.70206
+gradient boosting,6,0.04183,0.06452,0.67728
+gradient boosting,all,0.03397,0.05533,0.76349
+graph network,1,0.0209,0.03678,0.89606
+graph network,2,0.03001,0.05017,0.80609
+graph network,3,0.03484,0.05629,0.75531
+graph network,4,0.03821,0.06061,0.71583
+graph network,5,0.04085,0.06402,0.68257
+graph network,6,0.04321,0.06694,0.65262
+graph network,all,0.03466,0.05669,0.75175
+network without graph,1,0.02085,0.03676,0.89617
+network without graph,2,0.03001,0.05015,0.80621
+network without graph,3,0.03484,0.05628,0.75539
+network without graph,4,0.03819,0.06061,0.71581
+network without graph,5,0.04083,0.06404,0.68233
+network without graph,6,0.04322,0.06697,0.65231
+network without graph,all,0.03465,0.0567,0.75171
+random forest,1,0.02125,0.03765,0.89106
+random forest,2,0.02927,0.04882,0.81635
+random forest,3,0.03408,0.05509,0.76565
+random forest,4,0.0373,0.05921,0.72873
+random forest,5,0.03969,0.06237,0.69876
+random forest,6,0.04182,0.06506,0.6719
+random forest,all,0.03389,0.05546,0.76239
+ridge,1,0.0264,0.04172,0.86621
+ridge,2,0.03235,0.05143,0.79618
+ridge,3,0.03616,0.05692,0.74981
+ridge,4,0.03912,0.06119,0.71035
+ridge,5,0.04157,0.06471,0.67573
+ridge,6,0.04384,0.06767,0.64499
+ridge,all,0.03656,0.05792,0.74086
+same as now,1,0.02782,0.05273,0.78631
+same as now,2,0.04717,0.08297,0.46955
+same as now,3,0.06134,0.10245,0.18942
+same as now,4,0.07283,0.11696,-0.05836
+same as now,5,0.08281,0.12866,-0.28207
+same as now,6,0.09271,0.13974,-0.51372
+same as now,all,0.06409,0.10792,0.10036
+same as yesterday,1,0.06233,0.09643,0.28543
+same as yesterday,2,0.06247,0.09668,0.27981
+same as yesterday,3,0.06255,0.09679,0.27649
+same as yesterday,4,0.06255,0.09682,0.27471
+same as yesterday,5,0.06255,0.09683,0.27381
+same as yesterday,6,0.06253,0.09681,0.27357
+same as yesterday,all,0.06249,0.09673,0.27732
